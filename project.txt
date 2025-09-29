@@ -1,0 +1,711 @@
+Артур, [29.09.2025 11:39]
+╔══════════════════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                              ║
+║                        🍳 МЕТАПРОМПТ "FRIDGECHEF" - FLUTTER EDITION 🍳                      ║
+║                           Умный кулинарный ассистент нового поколения                        ║
+║                                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                              ║
+║  СИСТЕМА: Ты — senior Flutter разработчик и UX/UI дизайнер с экспертизой в создании         ║
+║  lifestyle и кулинарных мобильных приложений. Создай ГОТОВОЕ К РЕЛИЗУ cross-platform        ║
+║  приложение для подбора рецептов по имеющимся ингредиентам на Flutter.                      ║
+║                                                                                              ║
+║  ┌─────────────────────────────────────────────────────────────────────────────────────────┐ ║
+║  │                           🎯 ПРОЕКТ: "FRIDGECHEF"                                       │ ║
+║  │                     Революционный кулинарный помощник                                   │ ║
+║  └─────────────────────────────────────────────────────────────────────────────────────────┘ ║
+║                                                                                              ║
+║  ╭─ КОНЦЕПЦИЯ ПРИЛОЖЕНИЯ ─────────────────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  💡 ОСНОВНАЯ ИДЕЯ:                                                                     │ ║
+║  │  Пользователь указывает ингредиенты из холодильника/кухни →                           │ ║
+║  │  получает персонализированные рецепты с интерактивным планом готовки                  │ ║
+║  │                                                                                         │ ║
+║  │  🎨 ДИЗАЙН-ФИЛОСОФИЯ:                                                                  │ ║
+║  │  • Светлая, воздушная цветовая гамма (мятные, кремовые, персиковые оттенки)          │ ║
+║  │  • Минималистичный и интуитивно понятный Material Design 3.0                          │ ║
+║  │  • Визуально аппетитные карточки рецептов с Hero анимациями                           │ ║
+║  │  • Плавные Flutter анимации и микроинтеракции                                          │ ║
+║  │  • Нативная адаптация под iOS/Android платформы                                        │ ║
+║  │                                                                                         │ ║
+║  │  💰 МОДЕЛЬ МОНЕТИЗАЦИИ:                                                                │ ║
+║  │  • Freemium: базовые рецепты и функции бесплатно                                      │ ║
+║  │  • Pro подписка: эксклюзивные рецепты для гурманов, заготовки, AI-ассистент          │ ║
+║  │  • Ненавязчивая нативная реклама (AdMob) в бесплатной версии                          │ ║
+║  │  • Партнерские программы с продуктовыми магазинами и доставками                       │ ║
+║  │  • In-app покупки отдельных премиум коллекций рецептов                                │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+║                                                                                              ║
+║  ╭─ 🚀 ИННОВАЦИОННЫЕ FLUTTER ФИЧИ ──────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  📱 НАТИВНЫЕ ВОЗМОЖНОСТИ:                                                              │ ║
+║  │  • Camera Plugin: AR визуализация готового блюда через камеру                         │ ║
+
+Артур, [29.09.2025 11:39]
+║  │  • Speech Recognition: голосовое управление для рук-свободного использования          │ ║
+║  │  • Local Notifications: умные уведомления о сроках годности и таймерах готовки       │ ║
+║  │  • Haptic Feedback: тактильные отклики при взаимодействии                             │ ║
+║  │  • Biometric Auth: вход по отпечатку пальца/Face ID                                   │ ║
+║  │                                                                                         │ ║
+║  │  🤖 AI ИНТЕГРАЦИЯ:                                                                     │ ║
+║  │  • TensorFlow Lite: локальное распознавание продуктов                                 │ ║
+║  │  • ML Kit: анализ сочетаемости ингредиентов                                           │ ║
+║  │  • Cloud Functions: генерация персонализированных рекомендаций                        │ ║
+║  │  • Image Classifier: автоматическое определение продуктов по фото                     │ ║
+║  │                                                                                         │ ║
+║  │  🔄 ПЛАТФОРМЕННЫЕ ИНТЕГРАЦИИ:                                                          │ ║
+║  │  • iOS HealthKit / Android Health: синхронизация калорий и диеты                     │ ║
+║  │  • Google/Apple Pay: быстрые покупки недостающих ингредиентов                         │ ║
+║  │  • Share Extension: делиться рецептами через нативные возможности                     │ ║
+║  │  • Widget Support: домашний экран с быстрым доступом к рецептам                       │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+║                                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                   📱 FLUTTER АРХИТЕКТУРА                                     ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                              ║
+║  ┌─ ТЕХНИЧЕСКИЙ СТЕК ──────────────────────────────────────────────────────────────────────┐ ║
+║  │                                                                                          │ ║
+║  │  🛠️ FRONTEND (FLUTTER):                                                                 │ ║
+║  │  • Flutter 3.24+ (последняя стабильная версия)                                         │ ║
+║  │  • Dart 3.0+ с null safety                                                             │ ║
+║  │  • Material Design 3.0 + Cupertino для iOS                                             │ ║
+║  │  • Provider/Riverpod для управления состоянием                                         │ ║
+║  │  • GoRouter для навигации                                                              │ ║
+║  │  • Dio для HTTP запросов                                                               │ ║
+║  │  • Hive/SQLite для локального хранения                                                 │ ║
+║  │  • Firebase SDK для аутентификации и аналитики                                         │ ║
+║  │                                                                                          │ ║
+║  │  ⚙️ BACKEND:                                                                            │ ║
+║  │  • Node.js + Express + TypeScript                                                      │ ║
+║  │  • PostgreSQL для основной БД                                                          │ ║
+║  │  • Redis для кеширования                                                               │ ║
+║  │  • Firebase Cloud Functions для серверной логики                                       │ ║
+║  │  • JWT + Firebase Auth для аутентификации                                              │ ║
+║  │  • Cloudinary для изображений рецептов                                                 │ ║
+
+Артур, [29.09.2025 11:39]
+║  │  • Stripe + RevenueCat для платежей                                                    │ ║
+║  │                                                                                          │ ║
+║  │  📦 КЛЮЧЕВЫЕ FLUTTER PACKAGES:                                                          │ ║
+║  │  • camera: ^0.10.5 - работа с камерой                                                  │ ║
+║  │  • speech_to_text: ^6.3.0 - распознавание речи                                        │ ║
+║  │  • flutter_tts: ^3.7.0 - синтез речи                                                  │ ║
+║  │  • image_picker: ^1.0.4 - выбор изображений                                           │ ║
+║  │  • permission_handler: ^11.0.1 - управление разрешениями                              │ ║
+║  │  • local_auth: ^2.1.6 - биометрическая аутентификация                                 │ ║
+║  │  • connectivity_plus: ^5.0.1 - мониторинг сети                                        │ ║
+║  │  • flutter_local_notifications: ^16.1.0 - локальные уведомления                       │ ║
+║  │  • shared_preferences: ^2.2.2 - локальные настройки                                   │ ║
+║  │  • cached_network_image: ^3.3.0 - кеширование изображений                             │ ║
+║  │  • animations: ^2.0.8 - продвинутые анимации                                          │ ║
+║  │  • lottie: ^2.6.0 - анимации Lottie                                                   │ ║
+║  │  • flutter_staggered_animations: ^1.1.1 - последовательные анимации                   │ ║
+║  │                                                                                          │ ║
+║  └──────────────────────────────────────────────────────────────────────────────────────────┘ ║
+║                                                                                              ║
+║  ┌─ FLUTTER СТРУКТУРА ПРОЕКТА ─────────────────────────────────────────────────────────────┐ ║
+║  │                                                                                          │ ║
+║  │  fridge_chef/                                                                           │ ║
+║  │  ├── lib/                                                                               │ ║
+║  │  │   ├── main.dart                                                                      │ ║
+║  │  │   ├── app/                                                                           │ ║
+║  │  │   │   ├── app.dart                                                                   │ ║
+║  │  │   │   ├── routes.dart                                                                │ ║
+║  │  │   │   └── theme/                                                                     │ ║
+║  │  │   │       ├── app_theme.dart                                                         │ ║
+║  │  │   │       ├── app_colors.dart                                                        │ ║
+║  │  │   │       └── app_typography.dart                                                    │ ║
+║  │  │   ├── core/                                                                          │ ║
+║  │  │   │   ├── constants/                                                                 │ ║
+║  │  │   │   ├── services/                                                                  │ ║
+║  │  │   │   │   ├── api_service.dart                                                       │ ║
+║  │  │   │   │   ├── auth_service.dart                                                      │ ║
+║  │  │   │   │   ├── camera_service.dart                                                    │ ║
+║  │  │   │   │   ├── speech_service.dart                                                    │ ║
+║  │  │   │   │   └── notification_service.dart                                              │ ║
+║  │  │   │   ├── utils/                                                                     │ ║
+║  │  │   │   └── extensions/                                                                │ ║
+║  │  │   ├── features/                                                                      │ ║
+
+Артур, [29.09.2025 11:39]
+║  │  │   │   ├── auth/                                                                      │ ║
+║  │  │   │   │   ├── data/ (repositories, data sources)                                    │ ║
+║  │  │   │   │   ├── domain/ (entities, use cases)                                         │ ║
+║  │  │   │   │   └── presentation/ (pages, widgets, providers)                             │ ║
+║  │  │   │   ├── home/                                                                      │ ║
+║  │  │   │   ├── ingredients/                                                               │ ║
+║  │  │   │   ├── recipes/                                                                   │ ║
+║  │  │   │   ├── cooking/                                                                   │ ║
+║  │  │   │   ├── profile/                                                                   │ ║
+║  │  │   │   └── premium/                                                                   │ ║
+║  │  │   ├── shared/                                                                        │ ║
+║  │  │   │   ├── widgets/                                                                   │ ║
+║  │  │   │   │   ├── buttons/                                                               │ ║
+║  │  │   │   │   ├── cards/                                                                 │ ║
+║  │  │   │   │   ├── forms/                                                                 │ ║
+║  │  │   │   │   └── animations/                                                            │ ║
+║  │  │   │   └── models/                                                                    │ ║
+║  │  │   └── l10n/ (локализация)                                                           │ ║
+║  │  ├── assets/                                                                            │ ║
+║  │  │   ├── images/                                                                        │ ║
+║  │  │   ├── icons/                                                                         │ ║
+║  │  │   ├── animations/                                                                    │ ║
+║  │  │   └── fonts/                                                                         │ ║
+║  │  ├── android/                                                                           │ ║
+║  │  ├── ios/                                                                               │ ║
+║  │  ├── test/                                                                              │ ║
+║  │  ├── integration_test/                                                                  │ ║
+║  │  ├── pubspec.yaml                                                                       │ ║
+║  │  └── README.md                                                                          │ ║
+║  │                                                                                          │ ║
+║  └──────────────────────────────────────────────────────────────────────────────────────────┘ ║
+║                                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                              📱 ПОЛЬЗОВАТЕЛЬСКИЙ ИНТЕРФЕЙС                                   ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                              ║
+║  ╭─ ЭКРАНЫ И НАВИГАЦИЯ ──────────────────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  🏠 ГЛАВНЫЙ ЭКРАН (HomeScreen):                                                        │ ║
+║  │  • AppBar с приветствием и аватаром пользователя                                      │ ║
+║  │  • SearchBar "Что у вас есть?" с голосовым вводом                                     │ ║
+║  │  • Horizontal ListView быстрых категорий (мясо, овощи, крупы)                         │ ║
+
+Артур, [29.09.2025 11:39]
+║  │  • PageView "Рецепты дня" с Hero анимациями                                           │ ║
+║  │  • GridView "Скоро истекает" с продуктами из холодильника                             │ ║
+║  │  • FloatingActionButton для быстрого сканирования продуктов                           │ ║
+║  │  • BottomNavigationBar: Главная, Холодильник, Рецепты, Профиль                       │ ║
+║  │                                                                                         │ ║
+║  │  🧊 ЭКРАН ХОЛОДИЛЬНИКА (PantryScreen):                                                │ ║
+║  │  • TabBar с категориями продуктов                                                     │ ║
+║  │  • Drag & Drop GridView для управления ингредиентами                                  │ ║
+║  │  • Количество и единицы измерения с Stepper виджетами                                 │ ║
+║  │  • Color-coded индикаторы свежести продуктов                                          │ ║
+║  │  • FAB для QR/штрих-код сканирования                                                  │ ║
+║  │  • Pull-to-refresh для обновления списка                                              │ ║
+║  │                                                                                         │ ║
+║  │  🍽️ ЭКРАН РЕЦЕПТОВ (RecipesScreen):                                                   │ ║
+║  │  • SliverAppBar с поиском и фильтрами                                                 │ ║
+║  │  • Staggered GridView карточек рецептов                                               │ ║
+║  │  • Chip фильтры: время, тип кухни, сложность                                          │ ║
+║  │  • Процент совпадения с анимированным CircularProgressIndicator                       │ ║
+║  │  • Shimmer эффект при загрузке                                                        │ ║
+║  │                                                                                         │ ║
+║  │  👨‍🍳 ДЕТАЛЬНЫЙ РЕЦЕПТ (RecipeDetailScreen):                                           │ ║
+║  │  • CustomScrollView с SliverAppBar и Hero изображением                                │ ║
+║  │  • Expandable панель ингредиентов                                                     │ ║
+║  │  • Step-by-step инструкции с таймерами                                                │ ║
+║  │  • InteractiveViewer для увеличения изображений шагов                                 │ ║
+║  │  • Checkbox для отмечания выполненных шагов                                           │ ║
+║  │  • Floating кнопка "Начать готовить"                                                  │ ║
+║  │                                                                                         │ ║
+║  │  ⏱️ ЭКРАН ГОТОВКИ (CookingScreen):                                                     │ ║
+║  │  • Полноэкранный режим с минимальным UI                                               │ ║
+║  │  • Swipe-навигация между шагами                                                       │ ║
+║  │  • Animated CircularProgressIndicator для таймеров                                    │ ║
+║  │  • Voice commands для навигации                                                       │ ║
+║  │  • Keep screen on режим                                                               │ ║
+║  │                                                                                         │ ║
+║  │  💎 PRO РАЗДЕЛ (PremiumScreen):                                                        │ ║
+║  │  • Красивый onboarding с преимуществами                                               │ ║
+║  │  • Pricing cards с анимациями                                                         │ ║
+║  │  • Preview эксклюзивного контента                                                     │ ║
+║  │  • Success/Error states для покупок                                                   │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+
+Артур, [29.09.2025 11:39]
+║                                                                                              ║
+║  ╭─ 🎨 FLUTTER ДИЗАЙН СИСТЕМА ──────────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  🎨 ЦВЕТОВАЯ ПАЛИТРА:                                                                  │ ║
+║  │  MaterialColor primarySwatch = MaterialColor(0xFFF8FBF5, {                            │ ║
+║  │    50: Color(0xFFFDFEFC),   // Основной фон                                           │ ║
+║  │    100: Color(0xFFF8FBF5),  // Светло-мятный                                          │ ║
+║  │    200: Color(0xFFE8F5E8),  // Мятный                                                 │ ║
+║  │    300: Color(0xFFC9E4CA),  // Дополнительный мятный                                  │ ║
+║  │    400: Color(0xFFE8A87C),  // Персиковый акцент                                      │ ║
+║  │    500: Color(0xFF2D3748),  // Темно-серый текст                                      │ ║
+║  │  });                                                                                   │ ║
+║  │                                                                                         │ ║
+║  │  💫 АНИМАЦИИ И ПЕРЕХОДЫ:                                                               │ ║
+║  │  • Hero анимации для карточек рецептов                                                │ ║
+║  │  • Staggered анимации для списков                                                     │ ║
+║  │  • Lottie анимации для состояний загрузки                                             │ ║
+║  │  • Custom transitions между экранами                                                  │ ║
+║  │  • Micro-interactions с haptic feedback                                               │ ║
+║  │                                                                                         │ ║
+║  │  📱 АДАПТИВНОСТЬ:                                                                      │ ║
+║  │  • ResponsiveBuilder для разных размеров экранов                                      │ ║
+║  │  • Landscape/Portrait адаптация                                                       │ ║
+║  │  • Tablet-friendly макеты                                                             │ ║
+║  │  • Safe Area учет для notch и home indicator                                          │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+║                                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                   💾 БАЗА ДАННЫХ                                             ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                              ║
+║  ┌─ ЛОКАЛЬНАЯ БАЗА ДАННЫХ (HIVE) ─────────────────────────────────────────────────────────┐ ║
+║  │                                                                                          │ ║
+║  │  📦 HIVE MODELS:                                                                        │ ║
+║  │                                                                                          │ ║
+║  │  @HiveType(typeId: 0)                                                                   │ ║
+║  │  class LocalIngredient extends HiveObject {                                             │ ║
+║  │    @HiveField(0) late String id;                                                        │ ║
+║  │    @HiveField(1) late String name;                                                      │ ║
+║  │    @HiveField(2) late String category;                                                  │ ║
+║  │    @HiveField(3) late double quantity;                                                  │ ║
+
+Артур, [29.09.2025 11:39]
+║  │    @HiveField(4) late String unit;                                                      │ ║
+║  │    @HiveField(5) DateTime? expiryDate;                                                  │ ║
+║  │    @HiveField(6) late DateTime addedAt;                                                 │ ║
+║  │    @HiveField(7) String? imageUrl;                                                      │ ║
+║  │  }                                                                                       │ ║
+║  │                                                                                          │ ║
+║  │  @HiveType(typeId: 1)                                                                   │ ║
+║  │  class CachedRecipe extends HiveObject {                                                │ ║
+║  │    @HiveField(0) late String id;                                                        │ ║
+║  │    @HiveField(1) late String title;                                                     │ ║
+║  │    @HiveField(2) late String description;                                               │ ║
+║  │    @HiveField(3) late List<String> ingredients;                                         │ ║
+║  │    @HiveField(4) late List<String> instructions;                                        │ ║
+║  │    @HiveField(5) late int prepTime;                                                     │ ║
+║  │    @HiveField(6) late int cookTime;                                                     │ ║
+║  │    @HiveField(7) String? imageUrl;                                                      │ ║
+║  │    @HiveField(8) bool isFavorite = false;                                               │ ║
+║  │    @HiveField(9) bool isPremium = false;                                                │ ║
+║  │  }                                                                                       │ ║
+║  │                                                                                          │ ║
+║  └──────────────────────────────────────────────────────────────────────────────────────────┘ ║
+║                                                                                              ║
+║  ┌─ СЕРВЕРНАЯ БАЗА ДАННЫХ (POSTGRESQL) ───────────────────────────────────────────────────┐ ║
+║  │                                                                                          │ ║
+║  │  -- Пользователи                                                                        │ ║
+║  │  CREATE TABLE users (                                                                   │ ║
+║  │      id SERIAL PRIMARY KEY,                                                             │ ║
+║  │      firebase_uid VARCHAR(255) UNIQUE NOT NULL,                                         │ ║
+║  │      email VARCHAR(255) UNIQUE NOT NULL,                                                │ ║
+║  │      display_name VARCHAR(255),                                                         │ ║
+║  │      photo_url TEXT,                                                                    │ ║
+║  │      subscription_type ENUM('free', 'pro') DEFAULT 'free',                              │ ║
+║  │      subscription_expires_at TIMESTAMP,                                                 │ ║
+║  │      dietary_preferences JSON,                                                          │ ║
+║  │      allergens JSON,                                                                    │ ║
+║  │      created_at TIMESTAMP DEFAULT NOW(),                                                │ ║
+║  │      last_active TIMESTAMP DEFAULT NOW()                                                │ ║
+║  │  );                                                                                      │ ║
+║  │                                                                                          │ ║
+║  │  -- Ингредиенты                                                                         │ ║
+║  │  CREATE TABLE ingredients (                                                             │ ║
+║  │      id SERIAL PRIMARY KEY,                                                             │ ║
+
+Артур, [29.09.2025 11:39]
+║  │      name VARCHAR(255) NOT NULL,                                                        │ ║
+║  │      name_ru VARCHAR(255),                                                              │ ║
+║  │      category VARCHAR(100),                                                             │ ║
+║  │      subcategory VARCHAR(100),                                                          │ ║
+║  │      nutritional_info JSON,                                                             │ ║
+║  │      avg_shelf_life INTEGER, -- дни                                                     │ ║
+║  │      season VARCHAR(50),                                                                │ ║
+║  │      image_url TEXT,                                                                    │ ║
+║  │      barcode VARCHAR(255),                                                              │ ║
+║  │      created_at TIMESTAMP DEFAULT NOW()                                                 │ ║
+║  │  );                                                                                      │ ║
+║  │                                                                                          │ ║
+║  │  -- Рецепты                                                                             │ ║
+║  │  CREATE TABLE recipes (                                                                 │ ║
+║  │      id SERIAL PRIMARY KEY,                                                             │ ║
+║  │      title VARCHAR(255) NOT NULL,                                                       │ ║
+║  │      description TEXT,                                                                  │ ║
+║  │      difficulty ENUM('easy', 'medium', 'hard'),                                         │ ║
+║  │      prep_time INTEGER, -- минуты                                                       │ ║
+║  │      cook_time INTEGER, -- минуты                                                       │ ║
+║  │      total_time INTEGER, -- минуты                                                      │ ║
+║  │      servings INTEGER,                                                                  │ ║
+║  │      cuisine_type VARCHAR(100),                                                         │ ║
+║  │      is_premium BOOLEAN DEFAULT FALSE,                                                  │ ║
+║  │      instructions JSON, -- массив шагов с таймерами                                    │ ║
+║  │      tips JSON, -- советы шеф-повара                                                   │ ║
+║  │      nutritional_facts JSON,                                                            │ ║
+║  │      image_url TEXT,                                                                    │ ║
+║  │      video_url TEXT,                                                                    │ ║
+║  │      rating DECIMAL(3,2) DEFAULT 0,                                                     │ ║
+║  │      rating_count INTEGER DEFAULT 0,                                                    │ ║
+║  │      created_by INTEGER REFERENCES users(id),                                           │ ║
+║  │      created_at TIMESTAMP DEFAULT NOW(),                                                │ ║
+║  │      updated_at TIMESTAMP DEFAULT NOW()                                                 │ ║
+║  │  );                                                                                      │ ║
+║  │                                                                                          │ ║
+║  └──────────────────────────────────────────────────────────────────────────────────────────┘ ║
+║                                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                🚀 FLUTTER ФИЧИ И СЕРВИСЫ                                    ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                              ║
+
+Артур, [29.09.2025 11:39]
+║  ╭─ CAMERA & AI СЕРВИСЫ ─────────────────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  📸 CAMERA SERVICE:                                                                     │ ║
+║  │  class CameraService {                                                                  │ ║
+║  │    // Сканирование продуктов                                                           │ ║
+║  │    Future<List<Ingredient>> scanIngredients(XFile image);                              │ ║
+║  │    // AR визуализация готового блюда                                                   │ ║
+║  │    Future<void> showARPreview(Recipe recipe);                                          │ ║
+║  │    // Распознавание штрих-кодов                                                        │ ║
+║  │    Future<Product?> scanBarcode();                                                     │ ║
+║  │  }                                                                                      │ ║
+║  │                                                                                         │ ║
+║  │  🤖 AI SERVICE:                                                                         │ ║
+║  │  class AIService {                                                                      │ ║
+║  │    // Анализ совместимости ингредиентов                                                │ ║
+║  │    Future<double> analyzeCompatibility(List<Ingredient> ingredients);                  │ ║
+║  │    // Персональные рекомендации                                                        │ ║
+║  │    Future<List<Recipe>> getPersonalizedRecipes(UserProfile profile);                   │ ║
+║  │    // Генерация рецепта по фото                                                        │ ║
+║  │    Future<Recipe> generateRecipeFromImage(XFile image);                                │ ║
+║  │  }                                                                                      │ ║
+║  │                                                                                         │ ║
+║  │  🎤 SPEECH SERVICE:                                                                     │ ║
+║  │  class SpeechService {                                                                  │ ║
+║  │    // Голосовые команды                                                                │ ║
+║  │    Future<String> listenForCommand();                                                  │ ║
+║  │    // Чтение инструкций вслух                                                          │ ║
+║  │    Future<void> speakInstruction(String text);                                         │ ║
+║  │    // Голосовой поиск ингредиентов                                                     │ ║
+║  │    Future<List<Ingredient>> searchByVoice();                                           │ ║
+║  │  }                                                                                      │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+║                                                                                              ║
+║  ╭─ УВЕДОМЛЕНИЯ И ТАЙМЕРЫ ───────────────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  ⏰ NOTIFICATION SERVICE:                                                               │ ║
+║  │  class NotificationService {                                                            │ ║
+║  │    // Уведомления о сроках годности                                                    │ ║
+║  │    Future<void> scheduleExpiryReminder(Ingredient ingredient);                         │ ║
+║  │    // Таймеры готовки                                                                  │ ║
+║  │    Future<void> startCookingTimer(int minutes, String stepName);                       │ ║
+
+Артур, [29.09.2025 11:39]
+║  │    // Напоминания о рецептах                                                           │ ║
+║  │    Future<void> scheduleMealReminder(Recipe recipe, DateTime when);                    │ ║
+║  │    // Push уведомления новых рецептов                                                  │ ║
+║  │    Future<void> notifyNewRecipes(List<Recipe> recipes);                                │ ║
+║  │  }                                                                                      │ ║
+║  │                                                                                         │ ║
+║  │  ⏱️ TIMER SERVICE:                                                                      │ ║
+║  │  class TimerService extends ChangeNotifier {                                           │ ║
+║  │    Timer? _timer;                                                                      │ ║
+║  │    int _secondsRemaining = 0;                                                          │ ║
+║  │    bool _isActive = false;                                                             │ ║
+║  │                                                                                         │ ║
+║  │    void startTimer(int minutes);                                                       │ ║
+║  │    void pauseTimer();                                                                  │ ║
+║  │    void stopTimer();                                                                   │ ║
+║  │    void addTime(int minutes);                                                          │ ║
+║  │  }                                                                                      │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+║                                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                💰 МОНЕТИЗАЦИЯ В FLUTTER                                      ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                              ║
+║  ╭─ PAYMENT & SUBSCRIPTION ──────────────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  💳 REVENUE CAT INTEGRATION:                                                            │ ║
+║  │  class SubscriptionService {                                                            │ ║
+║  │    static const String proMonthlyId = 'fridgechef_pro_monthly';                        │ ║
+║  │    static const String proYearlyId = 'fridgechef_pro_yearly';                          │ ║
+║  │                                                                                         │ ║
+║  │    Future<CustomerInfo> getCurrentSubscription();                                       │ ║
+║  │    Future<Offerings> getAvailableOfferings();                                          │ ║
+║  │    Future<bool> purchaseSubscription(String productId);                                │ ║
+║  │    Future<bool> restorePurchases();                                                    │ ║
+║  │    bool isProUser(CustomerInfo customerInfo);                                          │ ║
+║  │  }                                                                                      │ ║
+║  │                                                                                         │ ║
+║  │  📱 ADMOB INTEGRATION:                                                                  │ ║
+║  │  class AdService {                                                                      │ ║
+║  │    // Баннерная реклама                                                                │ ║
+║  │    BannerAd createBannerAd();                                                          │ ║
+
+Артур, [29.09.2025 11:39]
+║  │    // Интерстициальная реклама между рецептами                                         │ ║
+║  │    Future<void> showInterstitialAd();                                                  │ ║
+║  │    // Rewarded реклама за премиум рецепт                                               │ ║
+║  │    Future<bool> showRewardedAd();                                                      │ ║
+║  │  }                                                                                      │ ║
+║  │                                                                                         │ ║
+║  │  💎 SUBSCRIPTION TIERS:                                                                 │ ║
+║  │                                                                                         │ ║
+║  │  🆓 FREE TIER:                                                                          │ ║
+║  │  • До 50 базовых рецептов в день                                                      │ ║
+║  │  • Стандартные ингредиенты (1000+)                                                    │ ║
+║  │  • Баннерная реклама внизу экрана                                                     │ ║
+║  │  • Интерстициальная реклама каждые 5 рецептов                                         │ ║
+║  │  • Базовые таймеры готовки                                                            │ ║
+║  │                                                                                         │ ║
+║  │  💰 PRO SUBSCRIPTION ($4.99/месяц, $39.99/год):                                       │ ║
+║  │  • Безлимитные рецепты и поиск                                                        │ ║
+║  │  • Эксклюзивные рецепты от шеф-поваров (500+)                                        │ ║
+║  │  • Рецепты заготовок и консервации                                                    │ ║
+║  │  • AI кулинарный ассистент                                                            │ ║
+║  │  • AR визуализация блюд                                                               │ ║
+║  │  • Персональный план питания                                                          │ ║
+║  │  • Экспорт списков покупок                                                            │ ║
+║  │  • Полностью без рекламы                                                              │ ║
+║  │  • Приоритетная поддержка                                                             │ ║
+║  │  • Семейный доступ (до 6 человек)                                                     │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+║                                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                             🚀 РАЗВЕРТЫВАНИЕ И ИНСТРУКЦИИ                                   ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                              ║
+║  ╭─ FLUTTER КОНФИГУРАЦИЯ ────────────────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  📱 PUBSPEC.YAML:                                                                       │ ║
+║  │  name: fridge_chef                                                                      │ ║
+║  │  description: Умный кулинарный помощник                                                │ ║
+║  │  version: 1.0.0+1                                                                      │ ║
+║  │                                                                                         │ ║
+║  │  environment:                                                                           │ ║
+║  │    sdk: '>=3.0.0 <4.0.0'                                                              │ ║
+║  │    flutter: ">=3.24.
+
+Артур, [29.09.2025 11:39]
+0"                                                                 │ ║
+║  │                                                                                         │ ║
+║  │  dependencies:                                                                          │ ║
+║  │    flutter: { sdk: flutter }                                                           │ ║
+║  │    # Core                                                                               │ ║
+║  │    provider: ^6.1.1                                                                    │ ║
+║  │    go_router: ^12.1.3                                                                  │ ║
+║  │    dio: ^5.3.3                                                                         │ ║
+║  │    # Local Storage                                                                      │ ║
+║  │    hive: ^2.2.3                                                                        │ ║
+║  │    hive_flutter: ^1.1.0                                                                │ ║
+║  │    shared_preferences: ^2.2.2                                                          │ ║
+║  │    # Firebase                                                                           │ ║
+║  │    firebase_core: ^2.24.2                                                              │ ║
+║  │    firebase_auth: ^4.15.3                                                              │ ║
+║  │    firebase_analytics: ^10.7.4                                                         │ ║
+║  │    cloud_firestore: ^4.13.6                                                            │ ║
+║  │    # Media & Camera                                                                     │ ║
+║  │    camera: ^0.10.5                                                                     │ ║
+║  │    image_picker: ^1.0.4                                                                │ ║
+║  │    cached_network_image: ^3.3.0                                                        │ ║
+║  │    # Speech & Audio                                                                     │ ║
+║  │    speech_to_text: ^6.3.0                                                              │ ║
+║  │    flutter_tts: ^3.7.0                                                                 │ ║
+║  │    # Notifications                                                                      │ ║
+║  │    flutter_local_notifications: ^16.1.0                                                │ ║
+║  │    # Permissions                                                                        │ ║
+║  │    permission_handler: ^11.0.1                                                         │ ║
+║  │    # Auth & Security                                                                    │ ║
+║  │    local_auth: ^2.1.6                                                                  │ ║
+║  │    # Animations                                                                         │ ║
+║  │    animations: ^2.0.8                                                                  │ ║
+║  │    lottie: ^2.6.0                                                                      │ ║
+║  │    flutter_staggered_animations: ^1.1.1                                                │ ║
+║  │    # Monetization                                                                       │ ║
+║  │    purchases_flutter: ^6.21.0  # RevenueCat                                            │ ║
+║  │    google_mobile_ads: ^4.0.0   # AdMob                                                 │ ║
+║  │    # Utils                                                                              │ ║
+║  │    connectivity_plus: ^5.0.1                                                           │ ║
+║  │    package_info_plus: ^5.0.1                                                           │ ║
+║  │    url_launcher: ^6.2.1                                                                │ ║
+║  │                                                                                         │ ║
+
+Артур, [29.09.2025 11:39]
+║  │  dev_dependencies:                                                                      │ ║
+║  │    flutter_test: { sdk: flutter }                                                      │ ║
+║  │    hive_generator: ^2.0.1                                                              │ ║
+║  │    build_runner: ^2.4.7                                                                │ ║
+║  │    flutter_launcher_icons: ^0.13.1                                                     │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+║                                                                                              ║
+║  ╭─ КОМАНДЫ ДЛЯ ЗАПУСКА ─────────────────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  🚀 УСТАНОВКА И ЗАПУСК:                                                                │ ║
+║  │                                                                                         │ ║
+║  │  # 1. Клонирование проекта                                                             │ ║
+║  │  git clone https://github.com/yourname/fridge-chef.git                                 │ ║
+║  │  cd fridge-chef                                                                        │ ║
+║  │                                                                                         │ ║
+║  │  # 2. Установка зависимостей                                                           │ ║
+║  │  flutter pub get                                                                       │ ║
+║  │  flutter pub run build_runner build                                                    │ ║
+║  │                                                                                         │ ║
+║  │  # 3. Настройка Firebase (создать проект в Firebase Console)                          │ ║
+║  │  firebase login                                                                        │ ║
+║  │  flutterfire configure                                                                 │ ║
+║  │                                                                                         │ ║
+║  │  # 4. Настройка .env файла                                                             │ ║
+║  │  cp .env.example .env                                                                  │ ║
+║  │  # Заполнить API ключи в .env файле                                                    │ ║
+║  │                                                                                         │ ║
+║  │  # 5. Генерация иконок                                                                 │ ║
+║  │  flutter pub run flutter_launcher_icons:main                                           │ ║
+║  │                                                                                         │ ║
+║  │  # 6. Запуск приложения                                                                │ ║
+║  │  flutter run --debug                                                                   │ ║
+║  │  flutter run --release                                                                 │ ║
+║  │                                                                                         │ ║
+║  │  # 7. Сборка для продакшена                                                            │ ║
+║  │  flutter build apk --release                                                           │ ║
+║  │  flutter build appbundle --release                                                     │ ║
+║  │  flutter build ipa --release                                                           │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+║                                                                                              ║
+
+Артур, [29.09.2025 11:39]
+║  ╭─ КОНФИГУРАЦИОННЫЕ ФАЙЛЫ ──────────────────────────────────────────────────────────────╮ ║
+║  │                                                                                         │ ║
+║  │  📄 .ENV EXAMPLE:                                                                       │ ║
+║  │  # API Configuration                                                                    │ ║
+║  │  API_BASE_URL=https://api.fridgechef.com                                               │ ║
+║  │  API_KEY=your_api_key_here                                                             │ ║
+║  │                                                                                         │ ║
+║  │  # Firebase Configuration                                                               │ ║
+║  │  FIREBASE_PROJECT_ID=fridge-chef-prod                                                  │ ║
+║  │                                                                                         │ ║
+║  │  # RevenueCat Configuration                                                             │ ║
+║  │  REVENUECAT_API_KEY=your_revenuecat_key                                                │ ║
+║  │                                                                                         │ ║
+║  │  # AdMob Configuration                                                                  │ ║
+║  │  ADMOB_APP_ID_ANDROID=ca-app-pub-XXXXXXXXXX~XXXXXXXXXX                                │ ║
+║  │  ADMOB_APP_ID_IOS=ca-app-pub-XXXXXXXXXX~XXXXXXXXXX                                    │ ║
+║  │  ADMOB_BANNER_AD_UNIT_ID=ca-app-pub-XXXXXXXXXX/XXXXXXXXXX                             │ ║
+║  │                                                                                         │ ║
+║  │  # AI Services                                                                          │ ║
+║  │  OPENAI_API_KEY=your_openai_key                                                        │ ║
+║  │  GOOGLE_VISION_API_KEY=your_vision_key                                                 │ ║
+║  │                                                                                         │ ║
+║  ╰─────────────────────────────────────────────────────────────────────────────────────────╯ ║
+║                                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                              📋 ТРЕБОВАНИЯ К ГОТОВОМУ КОДУ                                   ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                              ║
+║  ✅ ОБЯЗАТЕЛЬНЫЕ КОМПОНЕНТЫ:                                                                ║
+║                                                                                              ║
+║  🎯 АРХИТЕКТУРА:                                                                            ║
+║  • Clean Architecture с feature-based структурой                                            ║
+║  • MVVM паттерн с Provider/Riverpod                                                         ║
+║  • Repository pattern для работы с данными                                                  ║
+║  • Dependency Injection с GetIt                                                             ║
+║  • Error Handling с custom exceptions                                                       ║
+║                                                                                              ║
+║  📱 UI/UX:                                                                                  ║
+║  • Material Design 3.0 с кастомной темой                                                   ║
+║  • Адаптивный дизайн для всех экранов                                                      ║
+║  • Dark/Light режимы                                                                       ║
+║  • Анимации и переходы между экранами                                                      ║
+
+Артур, [29.09.2025 11:39]
+║  • Accessibility поддержка                                                                 ║
+║                                                                                              ║
+║  🔧 ФУНКЦИОНАЛЬНОСТЬ:                                                                       ║
+║  • Сканирование продуктов через камеру                                                     ║
+║  • Голосовые команды и синтез речи                                                         ║
+║  • Офлайн режим с локальным кешированием                                                   ║
+║  • Push уведомления и локальные напоминания                                                ║
+║  • Биометрическая аутентификация                                                           ║
+║                                                                                              ║
+║  💳 МОНЕТИЗАЦИЯ:                                                                            ║
+║  • RevenueCat интеграция для подписок                                                      ║
+║  • AdMob реклама с частотными ограничениями                                                ║
+║  • In-app purchases для премиум контента                                                   ║
+║  • A/B тестирование цен и фич                                                              ║
+║                                                                                              ║
+║  🔒 БЕЗОПАСНОСТЬ:                                                                           ║
+║  • Firebase Auth с multi-factor authentication                                              ║
+║  • Шифрование локальных данных                                                             ║
+║  • Certificate pinning для API                                                             ║
+║  • GDPR compliance для европейских пользователей                                           ║
+║                                                                                              ║
+║  📊 АНАЛИТИКА:                                                                              ║
+║  • Firebase Analytics события                                                              ║
+║  • Crashlytics для мониторинга сбоев                                                       ║
+║  • Performance monitoring                                                                   ║
+║  • User behavior tracking                                                                   ║
+║                                                                                              ║
+║  🧪 ТЕСТИРОВАНИЕ:                                                                           ║
+║  • Unit тесты для бизнес-логики (80%+ покрытие)                                            ║
+║  • Widget тесты для UI компонентов                                                         ║
+║  • Integration тесты основных флоу                                                         ║
+║  • Golden tests для UI consistency                                                          ║
+║                                                                                              ║
+║  📚 ДОКУМЕНТАЦИЯ:                                                                           ║
+║  • README.md с полной инструкцией по установке                                             ║
+║  • API документация                                                                        ║
+║  • Архитектурная диаграмма                                                                 ║
+║  • Troubleshooting guide                                                                    ║
+║                                                                                              ║
+║  🚀 РАЗВЕРТЫВАНИЕ:                                                                          ║
+║  • CI/CD pipeline с GitHub Actions                                                         ║
+║  • Automated testing на каждый commit                                                      ║
+
+Артур, [29.09.2025 11:39]
+║  • Staging и Production окружения                                                          ║
+║  • Automated app store deployment                                                           ║
+║                                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                  🎯 ФИНАЛЬНЫЙ РЕЗУЛЬТАТ                                      ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                              ║
+║  📦 ЧТО ДОЛЖНО БЫТЬ СОЗДАНО:                                                                ║
+║                                                                                              ║
+║  1. 📱 Полное Flutter приложение с исходным кодом                                           ║
+║  2. ⚙️ Backend API с документацией                                                          ║
+║  3. 🗄️ База данных с миграциями и seed данными                                              ║
+║  4. 🎨 Figma дизайн-макеты всех экранов                                                     ║
+║  5. 📋 Техническая документация                                                             ║
+║  6. 🚀 Инструкции по развертыванию                                                          ║
+║  7. 🧪 Тестовые сценарии и данные                                                           ║
+║  8. 📊 Настройки аналитики и мониторинга                                                    ║
+║  9. 💳 Конфигурация платежных систем                                                        ║
+║  10. 📱 Готовые сборки для App Store/Google Play                                            ║
+║                                                                                              ║
+║  🎯 КРИТЕРИИ ГОТОВНОСТИ:                                                                    ║
+║  • Приложение компилируется и запускается с первого раза                                   ║
+║  • Все основные функции работают без критических багов                                     ║
+║  • Монетизация настроена и протестирована                                                  ║
+║  • Есть live demo версия для тестирования                                                  ║
+║  • Код соответствует Flutter best practices                                               ║
+║  • Приложение готово к публикации в сторах                                                 ║
+║                                                                                              ║
+║  💡 ИННОВАЦИОННЫЕ ОСОБЕННОСТИ:                                                              ║
+║  • AI-powered рекомендации рецептов                                                        ║
+║  • AR визуализация готовых блюд                                                            ║
+║  • Голосовое управление во время готовки                                                   ║
+║  • Smart уведомления о сроках годности                                                     ║
+║  • Социальные функции для обмена рецептами                                                 ║
+║  • Integration с умными кухонными приборами                                                ║
+║                                                                                              ║
+║  🌟 УНИКАЛЬНЫЕ ПРЕИМУЩЕСТВА:                                                                ║
+║  • Первое в России приложение с AI анализом сочетаемости продуктов                        ║
+║  • Голосовой ассистент для рук-свободного использования                                    ║
+║  • AR технологии для визуализации результата                                               ║
+║  • Персонализация под диетические предпочтения                                             ║
+║  • Интеграция с популярными сервисами доставки                                             ║
+
+Артур, [29.09.2025 11:39]
+║                                                                                              ║
+║  Создай приложение, которое изменит подход людей к готовке и станет незаменимым            ║
+║  помощником на кухне каждого дома! 🍳✨                                                      ║
+║                                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════╝
